@@ -7,14 +7,14 @@ Now, the internet has become a constant presence, and turning my PC on is the de
 
 This app aims to bring back a bit more _intention_ to your screen time by simply asking what you plan to do, rather than aimlessly bounce between tabs. Enjoy and don't forget to take breaks!
 
-Built using Tauri and vanilla HTML and JavaScript
+Built using Tauri with vanilla HTML and JavaScript
 
-<img width="402" height="532" alt="image" src="https://github.com/user-attachments/assets/66556d99-e411-4893-9a95-c8aabb288e39" />
+<img width="402" height="572" alt="intention app morning colors" src="https://github.com/user-attachments/assets/723dde90-fda1-45cb-9a5a-acf5a23f60cd" />
 
-<img width="402" height="532" alt="image" src="https://github.com/user-attachments/assets/0f70e515-eaf9-43a8-a0d2-10bc95dd70a3" />
+<img width="402" height="572" alt="intention app afternoon colors" src="https://github.com/user-attachments/assets/4832bd84-6670-47fd-9ca2-a31cc9feb97f" />
 
-<img width="402" height="532" alt="image" src="https://github.com/user-attachments/assets/4c0ddf94-b0ad-48b0-a295-6207d76696d7" />
+<img width="402" height="572" alt="intention app evening colors" src="https://github.com/user-attachments/assets/add9a620-9940-4398-ab06-e6a8e77ba880" />
 
-<img width="402" height="532" alt="image" src="https://github.com/user-attachments/assets/2b0a0138-0f4b-4a7d-a611-c17eec3eef25" />
+<img width="402" height="572" alt="intention app night colors" src="https://github.com/user-attachments/assets/f9df15dd-648c-44fc-8125-6446f804837a" />
 
-<img width="316" height="79" alt="image" src="https://github.com/user-attachments/assets/07609bfe-a8c2-41ba-893d-698e1cd25e64" />
+<img width="316" height="79" alt="intention app work mode" src="https://github.com/user-attachments/assets/476c7280-b014-466d-a713-f4d87e5e336f" />
