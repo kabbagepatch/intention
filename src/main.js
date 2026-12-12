@@ -192,7 +192,48 @@ const fallThemes = {
   },
 }
 
-const themes = fallThemes;
+const winterThemes = {
+  'morning': {
+    'color-background-1': 'hsl(28, 51%, 75%)',
+    'color-background-2': 'hsl(47, 51%, 88%)',
+    'color-background-3': 'hsl(178, 26%, 78%)',
+    'color-text': 'hsl(0, 0%, 9%)',
+    'color-shadow': 'hsl(47, 51%, 84%)',
+    'color-icon-button': 'hsl(0, 0%, 9%)',
+    'color-button': 'hsl(178, 26%, 88%)',
+    'color-button-text': 'hsl(0, 0%, 1%)',
+  },
+  'afternoon': {
+    'color-background-1': 'hsl(244, 15%, 82%)',
+    'color-background-2': 'hsl(161, 31%, 88%)',
+    'color-background-3': 'hsl(185, 67%, 82%)',
+    'color-text': 'hsl(220, 44%, 35%)',
+    'color-shadow': 'hsl(244, 15%, 82%)',
+    'color-icon-button': 'hsl(231, 24%, 23%)',
+    'color-button': 'hsl(161, 51%, 89%)',
+    'color-button-text': 'hsl(0, 0%, 1%)',
+  },
+  'evening': {
+    'color-background-1': 'hsl(10, 100%, 85%)',
+    'color-background-2': 'hsl(2, 81%, 65%)',
+    'color-background-3': 'hsl(283, 74%, 14%)',
+    'color-text': 'hsl(10, 68%, 85%)',
+    'color-icon-button': 'hsl(283, 74%, 14%)',
+    'color-button': 'hsl(283, 74%, 14%)',
+    'color-button-text': 'hsl(0, 0%, 96%)',
+  },
+  'night': {
+    'color-background-1': 'hsl(0, 2%, 74%)',
+    'color-background-2': 'hsl(252, 14%, 19%)',
+    'color-background-3': 'hsl(270, 23%, 8%)',
+    'color-text': 'hsl(15, 87%, 92%)',
+    'color-icon-button': 'hsl(252, 14%, 9%)',
+    'color-button': 'hsl(35, 16%, 79%)',
+    'color-button-text': 'hsl(252, 14%, 9%)',
+  },
+}
+
+const themes = winterThemes;
 
 const stars = document.getElementById('stars');
 function createStars() {
@@ -215,6 +256,8 @@ const setTheme = () => {
   else if (currentHour < 16) theme = 'afternoon';
   else if (currentHour < 19) theme = 'evening';
   else theme = 'night';
+
+  theme = 'night';
 
   if (!Object.keys(themes).includes(theme)) return;
   if (curTheme === theme) return;
@@ -254,20 +297,20 @@ const setTheme = () => {
   if (topIcon && bottomIcon) {
     switch(theme) {
       case 'morning':
-        topIcon.src = './assets/fall/leaves.png';
-        bottomIcon.src = './assets/fall/cup.png';
+        topIcon.src = './assets/winter/mistletoe.png';
+        bottomIcon.src = './assets/winter/hot-chocolate.png';
         break;
       case 'afternoon':
-        topIcon.src = './assets/fall/autumn-leaves.png';
-        bottomIcon.src = './assets/fall/maple-leaf.png';
+        topIcon.src = './assets/winter/snowflake.png';
+        bottomIcon.src = './assets/winter/tree.png';
         break;
       case 'evening':
-        topIcon.src = './assets/fall/mushroom.png';
-        bottomIcon.src = './assets/fall/pumpkin.png';
+        topIcon.src = './assets/winter/candy-cane.png';
+        bottomIcon.src = './assets/winter/gloves.png';
         break;
       case 'night':
-        topIcon.src = './assets/fall/moon-bats.png';
-        bottomIcon.src = './assets/fall/drink.png';
+        topIcon.src = './assets/winter/santa.png';
+        bottomIcon.src = './assets/winter/christmas-tree-presents.png';
         break;
     }
   }

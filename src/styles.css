@@ -30,7 +30,7 @@
     0deg,
     var(--color-background-1) 0%,
     var(--color-background-2) 25%,
-    var(--color-background-3) 100%
+    var(--color-background-3) 90%
   );
 }
 
@@ -367,5 +367,5 @@ input.radio {
   right: 0;
   width: 55px;
   height: 55px;
-  margin: 2px;
+  margin: 2px 6px;
 }
